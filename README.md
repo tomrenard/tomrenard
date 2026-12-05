@@ -16,9 +16,9 @@ I did all of it alone, from the first questionnaire to the prices. The AI writes
 
 ## Other things I build
 
-- **[merk](https://github.com/tomrenard/merk)**: German and Moroccan Darija with spaced repetition. The AI teacher has a budget, and a fallback for when it's off.
-- **[vo2](https://github.com/tomrenard/vo2)**: endurance sports science, one question at a time. A check fails when a cited paper can't be found.
-- **[EuroLens](https://github.com/tomrenard/eurolens)**: European Parliament votes in plain English. I took the language model out, because a tool that claims to be neutral can't invent facts.
+- **[merk](https://github.com/tomrenard/merk)**: a German and Moroccan Darija course with flashcards and an AI teacher.
+- **[vo2](https://github.com/tomrenard/vo2)**: endurance sports science, learned one question at a time.
+- **[EuroLens](https://github.com/tomrenard/eurolens)**: European Parliament votes in plain English, and how your MEPs voted.
 
 How I work with coding agents: [tomrenard.site/harness](https://tomrenard.site/harness)
 
